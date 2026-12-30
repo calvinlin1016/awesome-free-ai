@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-30
  10  ゲートウェイとルーター                    $0.00
 ----------------------------------------------------
 317  件のサービス、すべて出典付き
-287  人が確認済み
+286  人が確認済み
 合計                                           $0.00
 ```
 
@@ -89,7 +89,7 @@ npm install -g 9routerx && 9routerx
 
 ## LLM API
 
-無料枠、無料モデル、登録クレジット付きの API キー。多くは OpenAI 互換。 94 件のサービス。29 件は 9RouterX に組み込み。88 件は人が確認済み。 [ウェブサイトで比較](https://awesome-free-ai.yanstd.dev/c/llm-api/).
+無料枠、無料モデル、登録クレジット付きの API キー。多くは OpenAI 互換。 94 件のサービス。29 件は 9RouterX に組み込み。87 件は人が確認済み。 [ウェブサイトで比較](https://awesome-free-ai.yanstd.dev/c/llm-api/).
 
 | サービス | 無料内容 | 制限 | 必要条件 | API | 9RouterX | 確認日 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -136,7 +136,7 @@ npm install -g 9routerx && 9routerx
 | [Kilo Gateway](https://awesome-free-ai.yanstd.dev/s/kilo-gateway/) | Free model pool through Kilo Gateway, with an Auto Free router across free models. | 未公開 | カード不要 | OpenAI 形式 | 組み込み | 2026-12-16 |
 | [KiosAPI](https://awesome-free-ai.yanstd.dev/s/kiosapi/) | OpenAI-compatible Indonesian API; verified accounts get 50 free model requests per day. | 50 requests/day per account (reset 07:00 WIB); 5 requests/min; max output ~2048 tokens and ~24k input characters per request | 未記載 | OpenAI 形式 | 組み込み | 2026-12-16 |
 | [KRAFTON Raon](https://awesome-free-ai.yanstd.dev/s/krafton-raon/) | KRAFTON's Raon LLM API is free for a limited time; SDKs, docs and a playground are included. | Not published; free for a limited time; per-user token/request limits may apply | 未記載 |  |  | 2026-12-18 |
-| [LLMTR](https://awesome-free-ai.yanstd.dev/s/llmtr/) | Turkish LLM gateway with a free model catalog; exact rate limits are not published. | Not published; free models listed in the catalog | 未記載 | OpenAI 形式 | インポートファイル | 2026-12-26 |
+| [LLMTR](https://awesome-free-ai.yanstd.dev/s/llmtr/) | Turkish LLM gateway with a free model catalog; exact rate limits are not published. | Not published; free models listed in the catalog | 未記載 | OpenAI 形式 | インポートファイル | 2026-12-30 |
 | [MegaNova](https://awesome-free-ai.yanstd.dev/s/meganova/) | Free Tier 1 access to smaller hosted models without a credit card. | Tier 1 free; models under 100B; free daily quota, amount not published | カード不要 | OpenAI 形式 | インポートファイル | 2026-12-19 |
 | [MegaSeek](https://awesome-free-ai.yanstd.dev/s/megaseek/) | OpenAI-compatible API with 100M free tokens a day on DeepSeek V4.1 Flash. | 100M tokens/day; 10 RPM; 3 concurrent; 200K context | カード不要 | OpenAI 形式 | インポートファイル | 2026-12-22 |
 | [Merkium](https://awesome-free-ai.yanstd.dev/s/merkium/) | Charon and Neptune are free; no credit card or billing step required. | 30 requests/minute per API key; Charon and Neptune are free | カード不要 | OpenAI 形式 | インポートファイル | 2026-12-18 |
@@ -166,7 +166,6 @@ npm install -g 9routerx && 9routerx
 | [Sail Research](https://awesome-free-ai.yanstd.dev/s/sail-research/) | Open-model inference API with $5 in free credits every month. | $5/month free credits; Starter $0 + compute | 未記載 |  |  | 2026-12-22 |
 | [Scaleway Generative APIs](https://awesome-free-ai.yanstd.dev/s/scaleway-generative-apis/) | Free token allowance on hosted open models in Europe. | 1,000,000 tokens for new customers | 未記載 | OpenAI 形式 | 組み込み | 2026-12-26 |
 | [SEA-LION](https://awesome-free-ai.yanstd.dev/s/sea-lion/) | Free API access to SEA-LION models for proof-of-concept use, limited to 10 requests per minute. | 10 requests/minute; proof-of-concept only; no limit increase | 未記載 | OpenAI 形式 | インポートファイル | 2026-12-19 |
-| [SenseNova](https://awesome-free-ai.yanstd.dev/s/sensenova/) | SenseNova's public beta is free, with 6.9 Flash and U1.6 Lite on the Free plan. | Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta | 未記載 |  |  | 2026-12-18 |
 | [SiliconFlow](https://awesome-free-ai.yanstd.dev/s/siliconflow/) | Permanently free models inside a mostly paid catalog of 100+ models. | Selected models are free (e.g. Xing4.0-29B, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | カード不要, Identity verification | OpenAI 形式 | 組み込み | 2026-12-26 |
 | [SimpleLLM](https://awesome-free-ai.yanstd.dev/s/simplellm/) | Free models on an OpenAI-compatible API with one concurrent request per account. | Free models: 1 concurrent request per account; hourly/daily caps unpublished | 未記載 | OpenAI 形式 | インポートファイル | 2026-12-19 |
 | [Synap402](https://awesome-free-ai.yanstd.dev/s/synap402/) | Daily free token allowance for an LLM API, with per-key and per-network rate limits. | 100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096 | 未記載 |  |  | 2026-12-19 |
@@ -184,6 +183,7 @@ npm install -g 9routerx && 9routerx
 | [BF16](https://awesome-free-ai.yanstd.dev/s/bf16/) | Free trial credit for uncensored model inference with zero prompt retention. | $0.20 trial credit, valid 30 days | カード不要 |  |  | 2026-12-26 |
 | [LLM.kiwi](https://awesome-free-ai.yanstd.dev/s/llm-kiwi/) | Free hosted chat and OpenAI-compatible API with baseline rate limits, no card required. | Not published; free plan with baseline rate limits | カード不要 |  |  | 2026-12-25 |
 | [Requesty](https://awesome-free-ai.yanstd.dev/s/requesty/) | Free models through one OpenAI-compatible gateway, with daily request limits per organization. | 200 requests/day, 20/minute per new organization; 1,000/day, 60/minute for paying organizations; no token charges | カード不要 | OpenAI 形式 | インポートファイル | 2026-12-26 |
+| [SenseNova](https://awesome-free-ai.yanstd.dev/s/sensenova/) | SenseNova's public beta Free plan includes 6.8 Flash Lite and U1 Fast with 60,000 credits every 5 hours. | Free plan: 6.8 Flash Lite + U1 Fast; 60,000 credits/5h; up to 20 API keys | 未記載 |  |  | 2026-12-30 |
 | [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/) (メンテナーによる) | AI token marketplace with a free tier of shared daily tokens and a public API key. | 200 million tokens/day shared across all users; resets 00:00 UTC (07:00 WIB) | 登録不要 | OpenAI 形式 | インポートファイル | 2026-12-27 |
 | [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/) | Limited-time free tier for one abliterated model; $0.10 trial credit also offered. | Qwen4 35B A3B free: 10 RPM, 2 concurrent, 256K context, 32K output; limited time | 未記載 |  |  | 2026-12-27 |
 | [FriendliAI](https://awesome-free-ai.yanstd.dev/s/friendli-ai/) | Inference platform offering trial services free for a limited period. | Trial Services may be free for a limited period; amount not published | 未記載 |  |  | 未確認 |
@@ -311,7 +311,7 @@ npm install -g 9routerx && 9routerx
 | [Everpop](https://awesome-free-ai.yanstd.dev/s/everpop/) | AI video clipping that turns uploaded long videos and podcasts into captioned Shorts and Reels, with a free first video and one free video each month. | First video free (no card); then 1 free video/month with a small mark; free public Shorts checker at /verify | カード不要 | 2026-12-26 |
 | [Google Flow](https://awesome-free-ai.yanstd.dev/s/google-flow/) | Free of charge plan with a Google Account; paid Google AI subscriptions add features. | 未公開 | 未記載 | 2026-12-16 |
 | [Hailuo AI](https://awesome-free-ai.yanstd.dev/s/hailuo/) | AI video generator with new-user free credits and paid credit packs. | New-user free credits; amount not published | 未記載 | 2026-12-16 |
-| [Headbop Maker](https://awesome-free-ai.yanstd.dev/s/headbop-maker/) | Browser-based head-bob video maker from one photo with a free daily watermarked export and no sign-up. | 1 free 480p export/day, up to 5 seconds, with watermark; preview free, no account | 登録不要 | 2026-12-26 |
+| [Headbop Maker](https://awesome-free-ai.yanstd.dev/s/headbop-maker/) | Browser-based head-bob video maker from one photo with a free daily watermarked export and no sign-up. | 1 free 480p export/day, up to 5 seconds, with watermark; preview free, no account | 登録不要 | 2026-12-30 |
 | [Kling AI](https://awesome-free-ai.yanstd.dev/s/kling/) | AI video generator with 3 free uses per day; subscribers get extra daily credits. | 3 free uses per day; paid credits for more | 未記載 | 2026-12-16 |
 | [LTX-Video](https://awesome-free-ai.yanstd.dev/s/ltx-video/) | Open-weight real-time video generation model; free to run locally. | 未公開 |  | 2026-12-16 |
 | [Magic Hour Image-to-Video](https://awesome-free-ai.yanstd.dev/s/magic-hour/) | Guest image-to-video tool: free 3-second 480p clips with audio and a watermark, 3 generations per day. | 3-second 480p MP4 with audio and watermark; 3 free generations per day shared across video and audio tools | 登録不要 | 2026-12-16 |

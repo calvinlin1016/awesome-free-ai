@@ -7,7 +7,7 @@
   "bot_checked_at": "2026-12-30T07:54:12.723Z",
   "counts": {
     "total": 317,
-    "verified": 287,
+    "verified": 286,
     "by_category": {
       "llm-api": 94,
       "chat": 21,
@@ -2415,20 +2415,20 @@
       "tos": "caution",
       "notes": "Limits are not published. Treat as best-effort; do not rely on it for production.",
       "watch": {
-        "url": "https://llmtr.com/",
+        "url": "https://llmtr.com/llms-full.txt",
         "contains": [
-          "LLMTR AI Gateway"
+          "Günlük kullanım kotasıyla ücretsiz sunulur"
         ]
       },
       "status": "active",
       "status_since": "2026-12-18",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-30",
       "added": "2026-12-18",
       "evidence": [
         {
-          "url": "https://llmtr.com/",
-          "quote": "Katalogdaki ücretsiz modelleri kredi harcamadan deneyebilirsiniz.",
-          "checked": "2026-12-26"
+          "url": "https://llmtr.com/llms-full.txt",
+          "quote": "Günlük kullanım kotasıyla ücretsiz sunulur; kota dolduğunda istekler ertesi güne kadar sınırlandırılır.",
+          "checked": "2026-12-30"
         }
       ],
       "display_status": "active",
@@ -3859,49 +3859,6 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/sea-lion/"
     },
     {
-      "id": "sensenova",
-      "name": "SenseNova",
-      "category": "llm-api",
-      "url": "https://www.sensenova.cn/",
-      "summary": "SenseNova's public beta is free, with 6.9 Flash and U1.6 Lite on the Free plan.",
-      "summary_i18n": {
-        "id": "Beta publik SenseNova gratis: 6.9 Flash dan U1.6 Lite di paket Free."
-      },
-      "free_type": "trial",
-      "limits": "Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta",
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "affiliation": "none",
-      "tos": "caution",
-      "notes": "Public beta is free; paid tiers are announced as coming. Beta access and quotas can change.",
-      "watch": {
-        "url": "https://www.sensenova.cn/token-plan",
-        "contains": [
-          "公测期完全免费开放"
-        ]
-      },
-      "status": "active",
-      "status_since": "2026-12-18",
-      "last_verified": "2026-12-18",
-      "added": "2026-12-18",
-      "evidence": [
-        {
-          "url": "https://www.sensenova.cn/token-plan",
-          "quote": "公测期完全免费开放",
-          "checked": "2026-12-18"
-        }
-      ],
-      "display_status": "active",
-      "bot_checked_at": "2026-12-30T07:53:58.425Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/sensenova/"
-    },
-    {
       "id": "siliconflow",
       "name": "SiliconFlow",
       "category": "llm-api",
@@ -4711,6 +4668,54 @@
       "display_status": "changed",
       "bot_checked_at": "2026-12-30T07:53:57.790Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/requesty/"
+    },
+    {
+      "id": "sensenova",
+      "name": "SenseNova",
+      "category": "llm-api",
+      "url": "https://www.sensenova.cn/",
+      "summary": "SenseNova's public beta Free plan includes 6.8 Flash Lite and U1 Fast with 60,000 credits every 5 hours.",
+      "summary_i18n": {
+        "id": "Paket Free beta publik SenseNova: 6.8 Flash Lite dan U1 Fast, 60.000 kredit tiap 5 jam."
+      },
+      "free_type": "credits",
+      "limits": "Free plan: 6.8 Flash Lite + U1 Fast; 60,000 credits/5h; up to 20 API keys",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "caution",
+      "notes": "Public beta Free plan renews 60,000 credits every 5 hours; paid plans and special-model rules are on the Token Plan page. Quotas can change.",
+      "watch": {
+        "url": "https://www.sensenova.cn/token-plan",
+        "contains": [
+          "60,000 积分 / 5 小时"
+        ]
+      },
+      "status": "changed",
+      "status_since": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://www.sensenova.cn/token-plan",
+          "quote": "现有官网公测信息显示 Free 支持 SenseNova 6.8 Flash Lite 与 SenseNova U1 Fast，最多 20 个 API Key，60,000 积分 / 5 小时。特殊模型另有规则，具体以官方文档为准。",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://www.sensenova.cn/token-plan",
+          "quote": "现有 Free 公测页面展示 60,000 积分 / 5 小时。",
+          "checked": "2026-12-30"
+        }
+      ],
+      "display_status": "changed",
+      "bot_checked_at": "2026-12-30T07:53:58.425Z",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/sensenova/"
     },
     {
       "id": "supertoken",
@@ -8554,22 +8559,22 @@
       "watch": {
         "url": "https://headbop-maker.net/",
         "contains": [
-          "480p clip a day"
+          "Free basic export = 480p, up to 5 s, once a day, small Headbop Maker watermark."
         ]
       },
       "status": "active",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-30",
       "added": "2026-12-26",
       "evidence": [
         {
           "url": "https://headbop-maker.net/",
-          "quote": "Previewing is free and needs no account. The basic export is one 480p clip a day, up to 5 seconds, with a small Headbop Maker watermark.",
-          "checked": "2026-12-26"
+          "quote": "Free basic export = 480p, up to 5 s, once a day, small Headbop Maker watermark.",
+          "checked": "2026-12-30"
         },
         {
           "url": "https://headbop-maker.net/",
-          "quote": "You pay nothing here, and there is no account to make.",
-          "checked": "2026-12-26"
+          "quote": "Choose a photo or use the sample drawing to preview the movement without an account.",
+          "checked": "2026-12-30"
         }
       ],
       "display_status": "active",

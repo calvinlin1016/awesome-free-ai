@@ -974,7 +974,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2026-12-30"
     },
     {
       "id": "meganova",
@@ -1610,28 +1610,6 @@
       "last_verified": "2026-12-19"
     },
     {
-      "id": "sensenova",
-      "name": "SenseNova",
-      "url": "https://www.sensenova.cn/",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/sensenova/",
-      "signup_url": null,
-      "base_url": null,
-      "openai_compatible": false,
-      "keyless": false,
-      "ninerouterx_id": null,
-      "free_type": "trial",
-      "limits": "Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta",
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "tos": "caution",
-      "data_use": null,
-      "status": "active",
-      "last_verified": "2026-12-18"
-    },
-    {
       "id": "siliconflow",
       "name": "SiliconFlow",
       "url": "https://siliconflow.cn",
@@ -2001,6 +1979,28 @@
       "data_use": null,
       "status": "changed",
       "last_verified": "2026-12-26"
+    },
+    {
+      "id": "sensenova",
+      "name": "SenseNova",
+      "url": "https://www.sensenova.cn/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/sensenova/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "credits",
+      "limits": "Free plan: 6.8 Flash Lite + U1 Fast; 60,000 credits/5h; up to 20 API keys",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "changed",
+      "last_verified": "2026-12-30"
     },
     {
       "id": "supertoken",
