@@ -29,16 +29,16 @@ AWESOME FREE AI                           2026-12-30
  38  Agents de code et IDE                     $0.00
  23  Génération d'images                       $0.00
  21  Génération de vidéos                      $0.00
- 25  Audio                                     $0.00
+ 26  Audio                                     $0.00
  15  Embeddings et RAG                         $0.00
   6  GPU et notebooks                          $0.00
  16  Programmes de crédits                     $0.00
  11  Exécuter des modèles en local             $0.00
- 27  Agents et automatisation                  $0.00
+ 29  Agents et automatisation                  $0.00
   7  Héberger des apps IA                      $0.00
  10  Passerelles et routeurs                   $0.00
 ----------------------------------------------------
-314  services, chacun avec une source
+317  services, chacun avec une source
 287  vérifiés par une personne
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Chercher sur le site
 
-Le [site](https://awesome-free-ai.yanstd.dev/) regroupe les 314 services sur une page. Cherchez par nom, modèle ou tâche, et filtrez par sans carte bancaire, sans inscription, compatible OpenAI ou intégré à 9RouterX. Chaque service a sa propre page avec les limites, le piège et la source.
+Le [site](https://awesome-free-ai.yanstd.dev/) regroupe les 317 services sur une page. Cherchez par nom, modèle ou tâche, et filtrez par sans carte bancaire, sans inscription, compatible OpenAI ou intégré à 9RouterX. Chaque service a sa propre page avec les limites, le piège et la source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Recherche de « video » sur le site Awesome Free AI, puis ouverture de la catégorie agents de code" width="100%"></a>
 
@@ -331,7 +331,7 @@ Crédits vidéo gratuits quotidiens ou mensuels, essais uniques et modèles ouve
 
 ## Audio
 
-Synthèse vocale, transcription, voix et musique. 25 services. 20 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/audio/).
+Synthèse vocale, transcription, voix et musique. 26 services. 20 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | Service | Ce qui est gratuit | Limites | Prérequis | Vérifié |
 | --- | --- | --- | --- | --- |
@@ -356,6 +356,7 @@ Synthèse vocale, transcription, voix et musique. 25 services. 20 vérifiés par
 | [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | non précisé | 2026-12-16 |
 | [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | non publié |  | 2026-12-16 |
 | [60db](https://awesome-free-ai.yanstd.dev/s/60db/) | Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. | 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups | sans carte | 2026-12-26 |
+| [Arcmira Speech Glossary](https://awesome-free-ai.yanstd.dev/s/arcmira-speech-glossary/) | Free zero-upload browser suite of 50 interactive speech, ASR, WebRTC, and captioning labs (20 live Web Audio). | Not published | sans inscription | pas encore |
 | [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/) | Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. | non publié |  | pas encore |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | non précisé | pas encore |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | non publié |  | pas encore |
@@ -449,7 +450,7 @@ Outils gratuits pour exécuter des modèles ouverts sur votre machine. 11 servic
 
 ## Agents et automatisation
 
-Outils open source pour créer des agents et des workflows IA. 27 services. 23 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/agents/).
+Outils open source pour créer des agents et des workflows IA. 29 services. 23 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Service | Ce qui est gratuit | Licence | Vérifié |
 | --- | --- | --- | --- |
@@ -478,6 +479,8 @@ Outils open source pour créer des agents et des workflows IA. 27 services. 23 v
 | [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/) | Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. |  | 2026-12-20 |
 | [Dify](https://awesome-free-ai.yanstd.dev/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Apache-2.0 | 2026-12-29 |
 | [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/) | Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. | Apache-2.0 | pas encore |
+| [Automatio](https://awesome-free-ai.yanstd.dev/s/automatio/) | Hosted AI agent for browser, research and coding tasks; new accounts get 1,000 one-time credits. |  | pas encore |
+| [Droid](https://awesome-free-ai.yanstd.dev/s/droid/) | Open-source Android AI agent that runs your apps on a hidden screen using free OpenCode models (no account) or your ChatGPT, Gemini, or Claude plan. | GPL-3.0 | pas encore |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | pas encore |
 | [UpvotePulse](https://awesome-free-ai.yanstd.dev/s/upvotepulse/) | Read public Reddit posts and comments through REST or a hosted MCP server with a monthly free allowance. |  | pas encore |
 

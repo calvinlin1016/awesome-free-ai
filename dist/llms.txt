@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 314 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-30.
+> Curated, machine-readable list of free AI services: 317 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-30.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -241,6 +241,7 @@
 - [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/): Free online text-to-speech tool with a weekly character allowance. Limits: 20,000 characters per week; some voices are unlimited. Verified 2026-12-16.
 - [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/): Open-source speech recognition model to run locally. Verified 2026-12-16.
 - [60db](https://awesome-free-ai.yanstd.dev/s/60db/): Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. Limits: 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups. Base URL: https://api.60db.ai/v1. Not verified yet.
+- [Arcmira Speech Glossary](https://awesome-free-ai.yanstd.dev/s/arcmira-speech-glossary/): Free zero-upload browser suite of 50 interactive speech, ASR, WebRTC, and captioning labs (20 live Web Audio). Limits: Not published. Not verified yet.
 - [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/): Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. Not verified yet.
 - [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/): Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). Limits: 200 AI credits/day. Not verified yet.
 - [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/): Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. Not verified yet.
@@ -333,6 +334,8 @@
 - [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/): Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. Limits: 5,000 trial credits for 14 days; 0.2 QPS, 1 concurrent; search 5 calls/day; first page only. Verified 2026-12-20.
 - [Dify](https://awesome-free-ai.yanstd.dev/s/dify/): Open-source LLM app and agent builder; free to self-host. Not verified yet.
 - [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/): Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. Limits: Free: up to 10 owned agents, 1 /loop, 1 Room OKR; BYOS Cloud sandboxes cost 0 platform Credits (own official subscription required). Not verified yet.
+- [Automatio](https://awesome-free-ai.yanstd.dev/s/automatio/): Hosted AI agent for browser, research and coding tasks; new accounts get 1,000 one-time credits. Limits: 1,000 one-time credits at sign-up. Not verified yet.
+- [Droid](https://awesome-free-ai.yanstd.dev/s/droid/): Open-source Android AI agent that runs your apps on a hidden screen using free OpenCode models (no account) or your ChatGPT, Gemini, or Claude plan. Not verified yet.
 - [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/): MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. Not verified yet.
 - [UpvotePulse](https://awesome-free-ai.yanstd.dev/s/upvotepulse/): Read public Reddit posts and comments through REST or a hosted MCP server with a monthly free allowance. Limits: Up to 50 requests and 12,500 credits per UTC month. Up to 25 items per page, 1 QPS, 1 concurrent request.. Not verified yet.
 

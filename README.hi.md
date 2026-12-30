@@ -29,16 +29,16 @@ AWESOME FREE AI                           2026-12-30
  38  कोडिंग एजेंट और IDE                          $0.00
  23  इमेज जनरेशन                                 $0.00
  21  वीडियो जनरेशन                              $0.00
- 25  ऑडियो                                     $0.00
+ 26  ऑडियो                                     $0.00
  15  एम्बेडिंग और RAG                             $0.00
   6  GPU और नोटबुक                              $0.00
  16  क्रेडिट कार्यक्रम                             $0.00
  11  मॉडल लोकल चलाएँ                            $0.00
- 27  एजेंट और ऑटोमेशन                             $0.00
+ 29  एजेंट और ऑटोमेशन                             $0.00
   7  AI ऐप होस्ट करें                             $0.00
  10  गेटवे और राउटर                              $0.00
 ----------------------------------------------------
-314  सेवाएँ, हर एक स्रोत के साथ
+317  सेवाएँ, हर एक स्रोत के साथ
 287  इंसान द्वारा सत्यापित
 कुल                                             $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-30
 
 ## वेबसाइट पर खोजें
 
-[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 314 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
+[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 317 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI वेबसाइट पर video खोजना, फिर कोडिंग एजेंट श्रेणी खोलना" width="100%"></a>
 
@@ -331,7 +331,7 @@ npm install -g 9routerx && 9routerx
 
 ## ऑडियो
 
-टेक्स्ट-टू-स्पीच, स्पीच-टू-टेक्स्ट, आवाज़ और संगीत. 25 सेवाएँ. 20 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/audio/).
+टेक्स्ट-टू-स्पीच, स्पीच-टू-टेक्स्ट, आवाज़ और संगीत. 26 सेवाएँ. 20 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | सेवा | क्या मुफ़्त है | सीमाएँ | ज़रूरतें | जाँचा |
 | --- | --- | --- | --- | --- |
@@ -356,6 +356,7 @@ npm install -g 9routerx && 9routerx
 | [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | नहीं बताया | 2026-12-16 |
 | [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | प्रकाशित नहीं |  | 2026-12-16 |
 | [60db](https://awesome-free-ai.yanstd.dev/s/60db/) | Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. | 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups | कार्ड नहीं | 2026-12-26 |
+| [Arcmira Speech Glossary](https://awesome-free-ai.yanstd.dev/s/arcmira-speech-glossary/) | Free zero-upload browser suite of 50 interactive speech, ASR, WebRTC, and captioning labs (20 live Web Audio). | Not published | साइनअप नहीं | अभी नहीं |
 | [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/) | Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. | प्रकाशित नहीं |  | अभी नहीं |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | नहीं बताया | अभी नहीं |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | प्रकाशित नहीं |  | अभी नहीं |
@@ -449,7 +450,7 @@ npm install -g 9routerx && 9routerx
 
 ## एजेंट और ऑटोमेशन
 
-एजेंट और AI वर्कफ़्लो बनाने के ओपन-सोर्स टूल. 27 सेवाएँ. 23 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/agents/).
+एजेंट और AI वर्कफ़्लो बनाने के ओपन-सोर्स टूल. 29 सेवाएँ. 23 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | सेवा | क्या मुफ़्त है | लाइसेंस | जाँचा |
 | --- | --- | --- | --- |
@@ -478,6 +479,8 @@ npm install -g 9routerx && 9routerx
 | [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/) | Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. |  | 2026-12-20 |
 | [Dify](https://awesome-free-ai.yanstd.dev/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Apache-2.0 | 2026-12-29 |
 | [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/) | Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. | Apache-2.0 | अभी नहीं |
+| [Automatio](https://awesome-free-ai.yanstd.dev/s/automatio/) | Hosted AI agent for browser, research and coding tasks; new accounts get 1,000 one-time credits. |  | अभी नहीं |
+| [Droid](https://awesome-free-ai.yanstd.dev/s/droid/) | Open-source Android AI agent that runs your apps on a hidden screen using free OpenCode models (no account) or your ChatGPT, Gemini, or Claude plan. | GPL-3.0 | अभी नहीं |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | अभी नहीं |
 | [UpvotePulse](https://awesome-free-ai.yanstd.dev/s/upvotepulse/) | Read public Reddit posts and comments through REST or a hosted MCP server with a monthly free allowance. |  | अभी नहीं |
 

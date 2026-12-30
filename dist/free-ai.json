@@ -6,7 +6,7 @@
   "updated": "2026-12-30",
   "bot_checked_at": "2026-12-30T07:54:12.723Z",
   "counts": {
-    "total": 314,
+    "total": 317,
     "verified": 287,
     "by_category": {
       "llm-api": 94,
@@ -14,12 +14,12 @@
       "coding": 38,
       "image": 23,
       "video": 21,
-      "audio": 25,
+      "audio": 26,
       "embeddings-rag": 15,
       "gpu-notebooks": 6,
       "credits": 16,
       "local": 11,
-      "agents": 27,
+      "agents": 29,
       "hosting": 7,
       "gateways": 10
     }
@@ -10118,6 +10118,60 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/60db/"
     },
     {
+      "id": "arcmira-speech-glossary",
+      "name": "Arcmira Speech Glossary",
+      "category": "audio",
+      "url": "https://arcmira.com/speech-glossary",
+      "summary": "Free zero-upload browser suite of 50 interactive speech, ASR, WebRTC, and captioning labs (20 live Web Audio).",
+      "free_type": "permanent",
+      "limits": "Not published",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": "Browser labs run client-side without uploading audio files; no account or login is required.",
+      "tags": [
+        "speech-to-text",
+        "audio",
+        "webrtc",
+        "captions"
+      ],
+      "affiliation": "none",
+      "notes": "Maintainer disclosure -- submitted by the Arcmira team. All 50 interactive browser labs and 20 Web Audio synthesizers are permanently free with no signup.",
+      "watch": {
+        "url": "https://arcmira.com/speech-glossary/readme",
+        "contains": [
+          "50 interactive labs",
+          "20 Web Audio"
+        ]
+      },
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-29",
+      "evidence": [
+        {
+          "url": "https://arcmira.com/speech-glossary/readme",
+          "quote": "50 entries · 50 interactive labs · 20 Web Audio",
+          "note": "Glossary methodology page confirming 50 browser labs and 20 Web Audio synthesizers.",
+          "checked": "2026-12-29"
+        },
+        {
+          "url": "https://arcmira.com/speech-glossary",
+          "quote": "Engineering reference with 50 zero-upload browser labs (20 live Web Audio) covering ASR, WER, diarization, captions, RAG, MCP, and spoken media monitoring.",
+          "note": "Main glossary page confirming zero-upload free browser labs with no login.",
+          "checked": "2026-12-29"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/arcmira-speech-glossary/"
+    },
+    {
       "id": "audiosmith",
       "name": "AudioSmith",
       "category": "audio",
@@ -13240,6 +13294,108 @@
       "display_status": "unverified",
       "bot_checked_at": "2026-12-30T07:53:41.555Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/agentschat/"
+    },
+    {
+      "id": "automatio",
+      "name": "Automatio",
+      "category": "agents",
+      "url": "https://automatio.ai",
+      "signup_url": "https://automatio.ai",
+      "summary": "Hosted AI agent for browser, research and coding tasks; new accounts get 1,000 one-time credits.",
+      "free_type": "trial",
+      "limits": "1,000 one-time credits at sign-up",
+      "access": [
+        "web",
+        "api",
+        "cli"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "watch": {
+        "url": "https://automatio.ai/pricing",
+        "contains": [
+          "1,000 credits"
+        ]
+      },
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-30",
+      "evidence": [
+        {
+          "url": "https://automatio.ai/pricing",
+          "quote": "Sign up for free and get 1,000 credits to start.",
+          "checked": "2026-12-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/automatio/"
+    },
+    {
+      "id": "droid",
+      "name": "Droid",
+      "category": "agents",
+      "url": "https://getdroid.app/",
+      "summary": "Open-source Android AI agent that runs your apps on a hidden screen using free OpenCode models (no account) or your ChatGPT, Gemini, or Claude plan.",
+      "free_type": "open-source",
+      "limits": null,
+      "access": [
+        "app",
+        "self-host"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": false
+      },
+      "commercial_use": true,
+      "tos": "ok",
+      "data_use": "No Droid servers; app logins stay on your phone, and prompts plus hidden-screen captures go only to the AI provider you select.",
+      "ninerouterx_id": null,
+      "open_source": {
+        "license": "GPL-3.0",
+        "repo": "https://github.com/AlexanderDetkov/droid"
+      },
+      "affiliation": "none",
+      "notes": "Submitted by the project maintainer. Requires Android 13 or later (no root, no PC); pairs once over Android Wireless debugging.",
+      "watch": {
+        "url": "https://getdroid.app/llms.txt",
+        "contains": [
+          "Free, open source AI agent for Android",
+          "GPL-3.0"
+        ]
+      },
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-29",
+      "evidence": [
+        {
+          "url": "https://getdroid.app/llms.txt",
+          "quote": "Free, open source AI agent for Android that uses your apps for you on a hidden screen of its own, while you keep using your phone.",
+          "checked": "2026-12-29"
+        },
+        {
+          "url": "https://getdroid.app/llms.txt",
+          "quote": "Works out of the box with free OpenCode models (no account, no API key), your ChatGPT account (Codex), Gemini with your Google account (Antigravity), or your Claude plan (Claude Code).",
+          "checked": "2026-12-29"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/AlexanderDetkov/droid/HEAD/LICENSE",
+          "quote": "GNU GENERAL PUBLIC LICENSE",
+          "note": "GPL-3.0 at repository root.",
+          "checked": "2026-12-29"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/droid/"
     },
     {
       "id": "orkas",
