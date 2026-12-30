@@ -1,0 +1,42 @@
+id: droid
+name: Droid
+category: agents
+url: https://getdroid.app/
+summary: Open-source Android AI agent that runs your apps on a hidden screen using free OpenCode models (no account) or your ChatGPT, Gemini, or Claude plan.
+free_type: open-source
+limits: null
+access:
+  - app
+  - self-host
+requires:
+  account: false
+  credit_card: false
+  phone: false
+commercial_use: true
+tos: ok
+data_use: No Droid servers; app logins stay on your phone, and prompts plus hidden-screen captures go only to the AI provider you select.
+ninerouterx_id: null
+open_source:
+  license: GPL-3.0
+  repo: https://github.com/AlexanderDetkov/droid
+affiliation: none
+notes: Submitted by the project maintainer. Requires Android 13 or later (no root, no PC); pairs once over Android Wireless debugging.
+watch:
+  url: https://getdroid.app/llms.txt
+  contains:
+    - "Free, open source AI agent for Android"
+    - "GPL-3.0"
+status: unverified
+last_verified: null
+added: '2026-12-29'
+evidence:
+  - url: https://getdroid.app/llms.txt
+    quote: "Free, open source AI agent for Android that uses your apps for you on a hidden screen of its own, while you keep using your phone."
+    checked: '2026-12-29'
+  - url: https://getdroid.app/llms.txt
+    quote: "Works out of the box with free OpenCode models (no account, no API key), your ChatGPT account (Codex), Gemini with your Google account (Antigravity), or your Claude plan (Claude Code)."
+    checked: '2026-12-29'
+  - url: https://raw.githubusercontent.com/AlexanderDetkov/droid/HEAD/LICENSE
+    quote: "GNU GENERAL PUBLIC LICENSE"
+    note: GPL-3.0 at repository root.
+    checked: '2026-12-29'
